@@ -1,6 +1,6 @@
 # Basic Syntax of Java
 
-![image](https://github.com/user-attachments/assets/a07727e3-f94a-4968-9243-0750f8a52dac)
+![image](https://github.com/user-attachments/assets/06ce3846-085f-444a-b2e0-12004a922e0e)
 
 ##   Syntax explination
 
