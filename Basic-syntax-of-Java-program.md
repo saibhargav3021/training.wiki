@@ -1,10 +1,6 @@
 # Basic Syntax of Java
 
-> public class HelloWorld {
->     public static void main(String[] args) {
->         System.out.println("Hello world");
-    }
-}
+![image](https://github.com/user-attachments/assets/a07727e3-f94a-4968-9243-0750f8a52dac)
 
 ##   Syntax explination
 
