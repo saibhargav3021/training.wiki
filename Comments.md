@@ -4,6 +4,6 @@
 
 ### Multi lime comment
 
-/* This is multi-line comment
-   We can use it for multiple lines
+/* This is multi-line comment.
+We can use it for multiple lines
 */
