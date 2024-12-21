@@ -10,5 +10,5 @@
 2. Object :- An object is an instance of a class. It's like a real-world entity that has properties and behaviors defined by the class.
 > In our above example 'myCar' is an example of object, which contains properties like color(red) and model(name/company)
 
-Method :- A method is a block of code inside a class that performs a specific task. It defines the behavior of the objects created from the class.
+3. Method :- A method is a block of code inside a class that performs a specific task. It defines the behavior of the objects created from the class.
 > In our above example we call the method 'displayDetails' to perform a specific task.
